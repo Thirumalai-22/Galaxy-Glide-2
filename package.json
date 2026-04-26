@@ -1,0 +1,14 @@
+{
+  "name": "galaxy_32glide_322",
+  "displayName": "Galaxy Glide 2",
+  "version": "1.0.5",
+  "description": "Galaxy Glide 2",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecosystem:cordova"
+  ],
+  "author": "Thiru"
+}
